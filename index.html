@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian Medical — Premium Healthcare, Redefined with Precision</title>
+  <meta name="description" content="Meridian Medical offers world-class, personalized healthcare services with cutting-edge technology. Book a consultation with Dr. Alexander Hayes today." />
+  <meta name="keywords" content="premium healthcare, private doctor, medical clinic, consultation, precision medicine" />
+  <meta name="author" content="Meridian Medical" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Meridian Medical — Healthcare, Redefined with Precision" />
+  <meta property="og:description" content="World-class personalized healthcare with cutting-edge technology." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300B4D8'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+</head>
+
+<body>
+  <!-- ============================================
+       SCROLL PROGRESS BAR
+       ============================================ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============================================
+       PARALLAX BACKGROUND SHAPES
+       ============================================ -->
+  <div class="parallax-shapes" aria-hidden="true">
+    <div class="parallax-shape parallax-shape--1" data-speed="0.02"></div>
+    <div class="parallax-shape parallax-shape--2" data-speed="0.035"></div>
+    <div class="parallax-shape parallax-shape--3" data-speed="0.025"></div>
+    <div class="parallax-shape parallax-shape--4" data-speed="0.03"></div>
+  </div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Main Navigation">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo" aria-label="Meridian Medical Home">
+        <div class="nav__logo-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M12 4v16M4 12h16" />
+          </svg>
+        </div>
+        <span>Meridian</span>
+      </a>
+
+      <div class="nav__links" id="navLinks">
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#contact" class="nav__cta magnetic-wrap" id="navCta">
+          <span>Book Consultation</span>
+        </a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge reveal">
+            <span class="hero__badge-dot"></span>
+            Now Accepting New Patients
+          </div>
+
+          <h1 class="hero__title reveal" style="transition-delay: 100ms;">
+            Healthcare,<br />
+            Redefined with<br />
+            <span class="hero__title-accent">Precision.</span>
+          </h1>
+
+          <p class="hero__desc reveal" style="transition-delay: 200ms;">
+            Experience the intersection of advanced medical science and personalized care. Where every diagnosis is precise, every treatment is tailored, and every patient is a priority.
+          </p>
+
+          <div class="hero__actions reveal" style="transition-delay: 300ms;">
+            <a href="#contact" class="btn-primary magnetic-wrap" id="heroCta">
+              <span>Book Consultation</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn-secondary magnetic-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/>
+              </svg>
+              <span>Explore Services</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal-scale" style="transition-delay: 200ms;">
+          <div class="hero__image-wrapper">
+            <img src="hero-medical.png" alt="Premium abstract 3D medical visualization with floating geometric shapes" width="540" height="540" loading="eager" />
+          </div>
+
+          <!-- Floating Stat Cards -->
+          <div class="hero__float-card hero__float-card--1">
+            <div class="float-card__icon float-card__icon--teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="float-card__value">99.2%</div>
+              <div class="float-card__label">Patient Satisfaction</div>
+            </div>
+          </div>
+
+          <div class="hero__float-card hero__float-card--2">
+            <div class="float-card__icon float-card__icon--mint">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="float-card__value">15K+</div>
+              <div class="float-card__label">Patients Treated</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         TRUST & CREDIBILITY
+         ============================================ -->
+    <section class="trust reveal" id="trust">
+      <div class="container">
+        <p class="trust__label">Trusted & Recognized By</p>
+        <div class="trust__grid">
+          <div class="trust__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            AMA Board Certified
+          </div>
+          <div class="trust__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+            Mayo Clinic Network
+          </div>
+          <div class="trust__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            Johns Hopkins Affiliate
+          </div>
+          <div class="trust__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            Published in The Lancet
+          </div>
+          <div class="trust__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Forbes Health 2024
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         SERVICES
+         ============================================ -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services__header">
+          <span class="section-label reveal">Our Specialties</span>
+          <h2 class="section-title reveal" style="transition-delay: 100ms;">Comprehensive Care,<br />Tailored to You</h2>
+          <p class="section-subtitle reveal" style="transition-delay: 200ms;">
+            Advanced medical specialties delivered with precision, compassion, and cutting-edge technology.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal-scale" style="transition-delay: 0ms;">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Precision Cardiology</h3>
+            <p class="service-card__desc">
+              Advanced cardiac diagnostics powered by AI-assisted ECG analysis, 4D echocardiography, and personalized risk stratification for proactive heart health.
+            </p>
+            <a href="#contact" class="service-card__link">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card reveal-scale" style="transition-delay: 150ms;">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Regenerative Medicine</h3>
+            <p class="service-card__desc">
+              Cutting-edge stem cell therapy, PRP treatments, and bioregenerative protocols designed to accelerate healing and restore vitality at the cellular level.
+            </p>
+            <a href="#contact" class="service-card__link">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card reveal-scale" style="transition-delay: 300ms;">
+            <div class="service-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Genomic Health</h3>
+            <p class="service-card__desc">
+              Comprehensive genetic testing and DNA-driven health insights for predictive diagnostics. Understand your predispositions before they become conditions.
+            </p>
+            <a href="#contact" class="service-card__link">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         ABOUT THE DOCTOR
+         ============================================ -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__image-wrapper reveal-left">
+          <img src="doctor-portrait.png" alt="Dr. Alexander Hayes – Board-certified physician in pristine white coat" width="500" height="625" loading="lazy" />
+          <div class="about__image-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__content">
+          <span class="section-label reveal">Meet Your Physician</span>
+          <h2 class="section-title reveal" style="transition-delay: 100ms;">Dr. Alexander Hayes,<br />MD, FACP</h2>
+          <p class="about__text reveal" style="transition-delay: 200ms;">
+            With over 18 years of clinical excellence, Dr. Hayes combines the rigor of evidence-based medicine with a patient-first philosophy. A graduate of Johns Hopkins School of Medicine and a Fellow of the American College of Physicians, he has dedicated his career to pioneering precision medicine approaches.
+          </p>
+          <p class="about__text reveal" style="transition-delay: 300ms;">
+            His practice integrates advanced genomic diagnostics, AI-driven health analytics, and compassionate care—ensuring every patient receives treatment that's as unique as their DNA.
+          </p>
+
+          <div class="about__stats reveal" style="transition-delay: 400ms;">
+            <div class="about__stat">
+              <div class="about__stat-value">18<span class="accent">+</span></div>
+              <div class="about__stat-label">Years Experience</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-value">15<span class="accent">K</span></div>
+              <div class="about__stat-label">Patients Served</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-value">40<span class="accent">+</span></div>
+              <div class="about__stat-label">Publications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         FAQ
+         ============================================ -->
+    <section class="faq" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__header">
+          <span class="section-label reveal">Frequently Asked</span>
+          <h2 class="section-title reveal" style="transition-delay: 100ms;">Questions &<br />Answers</h2>
+          <p class="section-subtitle reveal" style="transition-delay: 200ms;">
+            Everything you need to know about our practice, booking process, and what to expect during your visit.
+          </p>
+        </div>
+
+        <div class="faq__items">
+          <div class="faq-item reveal" style="transition-delay: 0ms;">
+            <button class="faq-item__question" id="faq-btn-1" aria-expanded="false" aria-controls="faq-answer-1">
+              What should I expect during my first consultation?
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-item__answer-inner">
+                Your initial visit includes a comprehensive health assessment, review of medical history, advanced diagnostic screening, and a personalized care plan. Allow approximately 60–90 minutes for a thorough evaluation.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 100ms;">
+            <button class="faq-item__question" id="faq-btn-2" aria-expanded="false" aria-controls="faq-answer-2">
+              Do you accept insurance?
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-item__answer-inner">
+                We operate as a concierge practice and provide detailed superbills for out-of-network reimbursement. We also offer transparent, competitive pricing for all services and flexible payment plans.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 200ms;">
+            <button class="faq-item__question" id="faq-btn-3" aria-expanded="false" aria-controls="faq-answer-3">
+              What advanced diagnostics do you offer?
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-item__answer-inner">
+                Our clinic features AI-assisted cardiac imaging, whole-genome sequencing, advanced metabolic panels, continuous glucose monitoring, and state-of-the-art 3D body composition analysis.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 300ms;">
+            <button class="faq-item__question" id="faq-btn-4" aria-expanded="false" aria-controls="faq-answer-4">
+              How quickly can I get an appointment?
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-item__answer-inner">
+                New patient consultations are typically available within 3–5 business days. Urgent same-day appointments may be available for existing patients. Contact us for immediate scheduling.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" style="transition-delay: 400ms;">
+            <button class="faq-item__question" id="faq-btn-5" aria-expanded="false" aria-controls="faq-answer-5">
+              Do you offer telemedicine or virtual visits?
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" id="faq-answer-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-item__answer-inner">
+                Yes. We offer HIPAA-compliant virtual consultations for follow-ups, medication management, and health coaching. Our telemedicine platform provides the same premium experience as an in-person visit.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         CONTACT / BOOKING
+         ============================================ -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <span class="section-label reveal">Get In Touch</span>
+          <h2 class="section-title reveal" style="transition-delay: 100ms;">Book Your<br />Consultation</h2>
+          <p class="section-subtitle reveal" style="transition-delay: 200ms; margin-bottom: 2.5rem;">
+            Take the first step towards precision healthcare. Our team responds within 2 business hours.
+          </p>
+
+          <div class="contact__detail reveal" style="transition-delay: 300ms;">
+            <div class="contact__detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact__detail-title">Visit Us</div>
+              <div class="contact__detail-text">450 Park Avenue, Suite 1200<br />New York, NY 10022</div>
+            </div>
+          </div>
+
+          <div class="contact__detail reveal" style="transition-delay: 400ms;">
+            <div class="contact__detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact__detail-title">Call Us</div>
+              <div class="contact__detail-text">+1 (212) 555-0178</div>
+            </div>
+          </div>
+
+          <div class="contact__detail reveal" style="transition-delay: 500ms;">
+            <div class="contact__detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact__detail-title">Office Hours</div>
+              <div class="contact__detail-text">Mon – Fri: 8:00 AM – 6:00 PM<br />Sat: 9:00 AM – 1:00 PM</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-card reveal-right" style="transition-delay: 200ms;">
+          <h3 class="contact__form-title">Request an Appointment</h3>
+          <form id="bookingForm" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="firstName" class="form__label">First Name</label>
+                <input type="text" id="firstName" class="form__input" placeholder="John" required />
+              </div>
+              <div class="form__group">
+                <label for="lastName" class="form__label">Last Name</label>
+                <input type="text" id="lastName" class="form__input" placeholder="Doe" required />
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="email" class="form__label">Email</label>
+                <input type="email" id="email" class="form__input" placeholder="john@example.com" required />
+              </div>
+              <div class="form__group">
+                <label for="phone" class="form__label">Phone</label>
+                <input type="tel" id="phone" class="form__input" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="service" class="form__label">Service of Interest</label>
+              <select id="service" class="form__select">
+                <option value="" disabled selected>Select a service</option>
+                <option value="cardiology">Precision Cardiology</option>
+                <option value="regenerative">Regenerative Medicine</option>
+                <option value="genomic">Genomic Health</option>
+                <option value="general">General Consultation</option>
+              </select>
+            </div>
+
+            <div class="form__group">
+              <label for="message" class="form__label">Additional Notes</label>
+              <textarea id="message" class="form__textarea" placeholder="Tell us briefly about your health concern..."></textarea>
+            </div>
+
+            <button type="submit" class="form__submit form__submit--whatsapp magnetic-wrap" id="submitBtn">
+              <svg class="whatsapp-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span>Send via WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="footer__logo">
+        <div class="footer__logo-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M12 4v16M4 12h16" />
+          </svg>
+        </div>
+        Meridian Medical
+      </a>
+
+      <div class="footer__links">
+        <a href="#services" class="footer__link">Services</a>
+        <a href="#about" class="footer__link">About</a>
+        <a href="#faq" class="footer__link">FAQ</a>
+        <a href="#contact" class="footer__link">Contact</a>
+      </div>
+
+      <p class="footer__copy">
+        &copy; 2024 Meridian Medical. All rights reserved. Designed for precision healthcare.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- ============================================
+       JAVASCRIPT — Animations, Interactions, Parallax
+       ============================================ -->
+  <script>
+    (() => {
+      'use strict';
+
+      /* ------------------------------------------
+         1. SCROLL PROGRESS BAR
+         ------------------------------------------ */
+      const scrollProgress = document.getElementById('scrollProgress');
+
+      function updateScrollProgress() {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? scrollTop / docHeight : 0;
+        scrollProgress.style.transform = `scaleX(${progress})`;
+      }
+
+      /* ------------------------------------------
+         2. NAVIGATION – Scroll Effect & Toggle
+         ------------------------------------------ */
+      const nav = document.getElementById('mainNav');
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+
+      function updateNav() {
+        nav.classList.toggle('scrolled', window.scrollY > 40);
+      }
+
+      navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        const isOpen = navLinks.classList.contains('open');
+        navToggle.setAttribute('aria-expanded', isOpen);
+      });
+
+      // Close mobile nav on link click
+      navLinks.querySelectorAll('.nav__link').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      /* ------------------------------------------
+         3. SCROLL REVEAL – IntersectionObserver
+         ------------------------------------------ */
+      const revealElements = document.querySelectorAll('.reveal, .reveal-scale, .reveal-left, .reveal-right');
+
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -60px 0px' }
+      );
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      /* ------------------------------------------
+         4. PARALLAX BACKGROUND SHAPES
+         ------------------------------------------ */
+      const parallaxShapes = document.querySelectorAll('.parallax-shape');
+      let ticking = false;
+
+      function updateParallax() {
+        const scrollY = window.scrollY;
+        parallaxShapes.forEach(shape => {
+          const speed = parseFloat(shape.dataset.speed) || 0.02;
+          const yOffset = scrollY * speed;
+          shape.style.transform = `translate3d(0, ${yOffset}px, 0)`;
+        });
+      }
+
+      /* ------------------------------------------
+         5. MAGNETIC HOVER EFFECT
+         ------------------------------------------ */
+      const magneticElements = document.querySelectorAll('.magnetic-wrap');
+
+      magneticElements.forEach(el => {
+        el.addEventListener('mousemove', (e) => {
+          const rect = el.getBoundingClientRect();
+          const x = e.clientX - rect.left - rect.width / 2;
+          const y = e.clientY - rect.top - rect.height / 2;
+          const strength = 0.2;
+          el.style.transform = `translate(${x * strength}px, ${y * strength}px)`;
+        });
+
+        el.addEventListener('mouseleave', () => {
+          el.style.transform = 'translate(0, 0)';
+        });
+      });
+
+      /* ------------------------------------------
+         6. FAQ ACCORDION
+         ------------------------------------------ */
+      const faqItems = document.querySelectorAll('.faq-item');
+
+      faqItems.forEach(item => {
+        const btn = item.querySelector('.faq-item__question');
+        const answer = item.querySelector('.faq-item__answer');
+
+        btn.addEventListener('click', () => {
+          const isActive = item.classList.contains('active');
+
+          // Close all
+          faqItems.forEach(other => {
+            other.classList.remove('active');
+            const otherAnswer = other.querySelector('.faq-item__answer');
+            otherAnswer.style.maxHeight = '0';
+            other.querySelector('.faq-item__question').setAttribute('aria-expanded', 'false');
+          });
+
+          // Open clicked if was closed
+          if (!isActive) {
+            item.classList.add('active');
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* ------------------------------------------
+         7. FORM INTERACTION
+         ------------------------------------------ */
+      const form = document.getElementById('bookingForm');
+
+      // ── WhatsApp Configuration ──────────────────────────
+      // Replace with your clinic's WhatsApp number (with country code, no spaces/dashes)
+      const WHATSAPP_NUMBER = '911234567890'; // e.g. 911234567890 for +91 1234567890
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const firstName = document.getElementById('firstName').value.trim();
+        const lastName  = document.getElementById('lastName').value.trim();
+        const email     = document.getElementById('email').value.trim();
+        const phone     = document.getElementById('phone').value.trim();
+        const service   = document.getElementById('service');
+        const serviceTxt= service.options[service.selectedIndex]?.text || 'Not specified';
+        const message   = document.getElementById('message').value.trim();
+
+        // Build a clean, formatted WhatsApp message
+        let waMessage = `🏥 *New Appointment Request*\n`;
+        waMessage += `━━━━━━━━━━━━━━━━━━━━\n`;
+        waMessage += `👤 *Name:* ${firstName} ${lastName}\n`;
+        if (email)   waMessage += `📧 *Email:* ${email}\n`;
+        if (phone)   waMessage += `📱 *Phone:* ${phone}\n`;
+        waMessage += `🩺 *Service:* ${serviceTxt}\n`;
+        if (message) waMessage += `💬 *Notes:* ${message}\n`;
+        waMessage += `━━━━━━━━━━━━━━━━━━━━\n`;
+        waMessage += `_Sent from Meridian Medical website_`;
+
+        // Open WhatsApp with pre-filled message
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+        window.open(waUrl, '_blank');
+
+        // Visual feedback
+        const submitBtn = document.getElementById('submitBtn');
+        const originalHTML = submitBtn.innerHTML;
+        submitBtn.querySelector('span').textContent = 'Opening WhatsApp ✓';
+        submitBtn.style.pointerEvents = 'none';
+        submitBtn.style.opacity = '0.7';
+
+        setTimeout(() => {
+          submitBtn.innerHTML = originalHTML;
+          submitBtn.style.pointerEvents = 'auto';
+          submitBtn.style.opacity = '1';
+          form.reset();
+        }, 3000);
+      });
+
+      /* ------------------------------------------
+         8. SMOOTH SCROLL FOR ANCHOR LINKS
+         ------------------------------------------ */
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', (e) => {
+          const targetId = anchor.getAttribute('href');
+          if (targetId === '#') return;
+          e.preventDefault();
+          const target = document.querySelector(targetId);
+          if (target) {
+            const offsetTop = target.getBoundingClientRect().top + window.scrollY - 80;
+            window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+          }
+        });
+      });
+
+      /* ------------------------------------------
+         9. UNIFIED SCROLL HANDLER (Performance)
+         ------------------------------------------ */
+      function onScroll() {
+        if (!ticking) {
+          requestAnimationFrame(() => {
+            updateScrollProgress();
+            updateNav();
+            updateParallax();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Initial calls
+      updateNav();
+      updateScrollProgress();
+
+      /* ------------------------------------------
+         10. COUNTER ANIMATION (About Stats)
+         ------------------------------------------ */
+      const statValues = document.querySelectorAll('.about__stat-value');
+      let statsAnimated = false;
+
+      const statsObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && !statsAnimated) {
+              statsAnimated = true;
+              animateCounters();
+              statsObserver.disconnect();
+            }
+          });
+        },
+        { threshold: 0.5 }
+      );
+
+      const statsSection = document.querySelector('.about__stats');
+      if (statsSection) statsObserver.observe(statsSection);
+
+      function animateCounters() {
+        statValues.forEach(stat => {
+          const text = stat.textContent;
+          const match = text.match(/(\d+)/);
+          if (!match) return;
+
+          const target = parseInt(match[1], 10);
+          const suffix = text.replace(match[1], '');
+          const duration = 1500;
+          const startTime = performance.now();
+
+          function step(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            // Ease-out cubic
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = Math.round(target * eased);
+
+            // Rebuild with accent spans
+            stat.innerHTML = current + suffix.replace(/([+K])/g, '<span class="accent">$1</span>');
+
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            }
+          }
+
+          requestAnimationFrame(step);
+        });
+      }
+
+    })();
+  </script>
+</body>
+</html>

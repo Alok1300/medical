@@ -1241,6 +1241,8 @@ ul, ol {
 /* ============================================================
    RESPONSIVE
    ============================================================ */
+
+/* --- Tablet (≤ 1024px) --- */
 @media (max-width: 1024px) {
   .hero__grid {
     grid-template-columns: 1fr;
@@ -1267,7 +1269,7 @@ ul, ol {
   }
 
   .hero__image-wrapper {
-    max-width: 400px;
+    max-width: 380px;
     margin: 0 auto;
   }
 
@@ -1292,6 +1294,11 @@ ul, ol {
     max-width: 100%;
   }
 
+  .about__image-wrapper {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
   .faq__grid {
     grid-template-columns: 1fr;
     gap: var(--space-lg);
@@ -1299,15 +1306,28 @@ ul, ol {
 
   .faq__header {
     position: static;
+    text-align: center;
   }
 
   .contact__grid {
     grid-template-columns: 1fr;
     gap: var(--space-lg);
   }
+
+  .contact__info {
+    max-width: 100%;
+  }
 }
 
+
+/* --- Mobile (≤ 768px) --- */
 @media (max-width: 768px) {
+  /* Prevent horizontal overflow */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  /* Navigation – show hamburger, hide links */
   .nav__links {
     display: none;
   }
@@ -1330,10 +1350,111 @@ ul, ol {
     gap: var(--space-sm);
     box-shadow: var(--shadow-md);
     border-bottom: 1px solid var(--clr-border);
+    z-index: 999;
+  }
+
+  .nav__links.open .nav__link {
+    padding: 0.75rem 0;
+    font-size: var(--fs-body);
+  }
+
+  .nav__links.open .nav__cta {
+    width: 100%;
+    justify-content: center;
+    margin-top: var(--space-xs);
+  }
+
+  /* Hero – reduce spacing, stack CTA buttons */
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--nav-height) + var(--space-md));
+    padding-bottom: var(--space-lg);
+  }
+
+  .hero__grid {
+    min-height: auto;
+    padding: var(--space-md) 0;
+  }
+
+  .hero__image-wrapper {
+    max-width: 280px;
+  }
+
+  .hero__float-card {
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .hero__float-card--1 {
+    left: 0;
+    bottom: 10%;
+  }
+
+  .hero__float-card--2 {
+    right: 0;
+    top: 10%;
+  }
+
+  .float-card__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .float-card__value {
+    font-size: 1.05rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+    /* Touch-friendly size */
+    min-height: 48px;
+  }
+
+  /* Trust – vertical stack on mobile */
+  .trust {
+    padding: var(--space-lg) 0;
+  }
+
+  .trust__grid {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .trust__item {
+    font-size: 0.95rem;
+  }
+
+  /* Services – single column */
+  .services {
+    padding: var(--space-2xl) 0;
   }
 
   .services__grid {
     grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+
+  .service-card {
+    padding: var(--space-md);
+  }
+
+  /* About section */
+  .about {
+    padding: var(--space-2xl) 0;
+  }
+
+  .about__image-wrapper {
+    max-width: 100%;
   }
 
   .about__stats {
@@ -1341,19 +1462,138 @@ ul, ol {
     gap: var(--space-xs);
   }
 
+  .about__stat-value {
+    font-size: 1.4rem;
+  }
+
+  /* FAQ – full width */
+  .faq {
+    padding: var(--space-2xl) 0;
+  }
+
+  .faq-item__question {
+    padding: 1rem;
+    font-size: var(--fs-small);
+    gap: 0.75rem;
+    /* Touch-friendly tap target */
+    min-height: 48px;
+  }
+
+  .faq-item__answer-inner {
+    padding: 0 1rem 1rem;
+  }
+
+  /* Contact – form tweaks */
+  .contact {
+    padding: var(--space-2xl) 0;
+  }
+
+  .contact__form-card {
+    padding: var(--space-md);
+  }
+
   .form__row {
     grid-template-columns: 1fr;
+  }
+
+  .form__input,
+  .form__select,
+  .form__textarea {
+    /* Touch-friendly inputs */
+    min-height: 48px;
+    font-size: 16px; /* Prevents iOS zoom on focus */
+  }
+
+  .form__submit {
+    min-height: 52px;
+    font-size: var(--fs-body);
+  }
+
+  /* Footer – stack vertically */
+  .footer {
+    padding: var(--space-lg) 0 var(--space-md);
   }
 
   .footer__inner {
     flex-direction: column;
     text-align: center;
+    gap: var(--space-sm);
   }
+
+  .footer__links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-sm);
+  }
+
+  /* Sections general spacing */
+  .section-title {
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+  }
+
+  .section-subtitle {
+    font-size: var(--fs-small);
+  }
+
+  /* Parallax shapes – scale down */
+  .parallax-shape--1 { width: 300px; height: 300px; }
+  .parallax-shape--2 { width: 250px; height: 250px; }
+  .parallax-shape--3 { width: 200px; height: 200px; }
+  .parallax-shape--4 { width: 175px; height: 175px; }
 }
 
+
+/* --- Small Phone (≤ 480px) --- */
 @media (max-width: 480px) {
+  .container {
+    padding: 0 var(--space-sm);
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+
+  .hero__desc {
+    font-size: var(--fs-small);
+  }
+
+  .hero__badge {
+    font-size: 0.7rem;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .hero__image-wrapper {
+    max-width: 220px;
+  }
+
+  .hero__float-card {
+    display: none; /* Too cramped for floating cards */
+  }
+
   .about__stats {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about__stat {
+    padding: 0.6rem 0.4rem;
+  }
+
+  .about__stat-value {
+    font-size: 1.2rem;
+  }
+
+  .about__stat-label {
+    font-size: 0.7rem;
+  }
+
+  .contact__detail {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .trust__item {
+    font-size: 0.85rem;
   }
 }
 
